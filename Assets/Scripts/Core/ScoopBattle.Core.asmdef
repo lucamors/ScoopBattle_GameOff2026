@@ -1,0 +1,7 @@
+{
+    "name": "ScoopBattle.Core",
+    "rootNamespace": "ScoopBattle.Core",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

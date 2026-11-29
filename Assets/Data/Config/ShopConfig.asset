@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8114ac851289754db990578d0140fed, type: 3}
+  m_Name: ShopConfig
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ShopConfig
+  coinsPerDay: 10
+  dayCoins: 0a0000000b0000000c0000000d0000000e0000000f0000001000000011000000120000001300000014000000150000001600000017000000
+  rerollCost: 1
+  sellValuePerLevel: 1
+  shopSlots: 4
+  coneSlots: 6
+  benchSlots: 4
+  fuseCounts: 0300000002000000
+  levelLikeMultipliers:
+  - 1
+  - 2.5
+  - 5
+  tierNames:
+  - Common
+  - Rare
+  - Legendary
+  dayOdds:
+  - tierWeights:
+    - 100
+    - 0
+    - 0
+  - tierWeights:
+    - 100
+    - 0
+    - 0
+  - tierWeights:
+    - 90
+    - 10
+    - 0
+  - tierWeights:
+    - 75
+    - 22
+    - 3
+  - tierWeights:
+    - 58
+    - 32
+    - 10
+  - tierWeights:
+    - 45
+    - 38
+    - 17
+  - tierWeights:
+    - 33
+    - 40
+    - 27
+  - tierWeights:
+    - 22
+    - 38
+    - 40
+  - tierWeights:
+    - 15
+    - 33
+    - 52
+  - tierWeights:
+    - 12
+    - 28
+    - 60
+  - tierWeights:
+    - 10
+    - 26
+    - 64
+  - tierWeights:
+    - 8
+    - 24
+    - 68
+  - tierWeights:
+    - 6
+    - 22
+    - 72
+  - tierWeights:
+    - 5
+    - 20
+    - 75

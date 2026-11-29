@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322414a7efd1a114f9bf0b593f7b5f6e, type: 3}
+  m_Name: Scoop_Vanilla
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopData
+  id: vanilla
+  displayName: Vanilla
+  description: 
+  sprite: {fileID: 1082053634987186468, guid: c740d21f8c89408e81adbd54c9b05b27, type: 3}
+  caseSprite: {fileID: 21300000, guid: 303d1d5ad9404529a2b86119b4fcf2e4, type: 3}
+  color: {r: 0.9490196, g: 0.8627451, b: 0.6117647, a: 1}
+  cost: 3
+  family: 0
+  tier: 1
+  like: 1
+  cooldown: 2
+  onLickStatuses:
+  - status: 1
+    amount: 2
+  - status: 4
+    amount: 3
+  effects:
+  - trigger: 2
+    action: 2
+    target: 3
+    stat: 3
+    amount: 1

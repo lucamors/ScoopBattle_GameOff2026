@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322414a7efd1a114f9bf0b593f7b5f6e, type: 3}
+  m_Name: Scoop_Stracciatella
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopData
+  id: stracciatella
+  displayName: Stracciatella
+  description: 
+  sprite: {fileID: -9194447632254471811, guid: 73b0b6480f514c968f0b97273951a1ff, type: 3}
+  caseSprite: {fileID: 21300000, guid: 7207aeeba26249e0bf458eb94910208e, type: 3}
+  color: {r: 0.9882353, g: 0.9647059, b: 0.8980392, a: 1}
+  cost: 3
+  family: 0
+  tier: 1
+  like: 4
+  cooldown: 2
+  onLickStatuses:
+  - status: 0
+    amount: 2
+  effects:
+  - trigger: 3
+    action: 3
+    target: 0
+    stat: 0
+    amount: 1
+  - trigger: 4
+    action: 3
+    target: 0
+    stat: 0
+    amount: 2

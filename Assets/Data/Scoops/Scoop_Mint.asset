@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322414a7efd1a114f9bf0b593f7b5f6e, type: 3}
+  m_Name: Scoop_Mint
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopData
+  id: mint
+  displayName: Mint
+  description: 
+  sprite: {fileID: -4987337320017983735, guid: 9a0c63474bb5a7045b1fbeac58780f2f, type: 3}
+  caseSprite: {fileID: 21300000, guid: c403287b6a590f14584ffbf956c7e9e9, type: 3}
+  color: {r: 0.31318697, g: 0.64150345, b: 0.4926755, a: 1}
+  cost: 4
+  family: 2
+  tier: 2
+  like: 5
+  cooldown: 1.8
+  onLickStatuses:
+  - status: 2
+    amount: 2
+  effects:
+  - trigger: 0
+    action: 2
+    target: 5
+    stat: 0
+    amount: 4

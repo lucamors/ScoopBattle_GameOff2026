@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322414a7efd1a114f9bf0b593f7b5f6e, type: 3}
+  m_Name: Scoop_Gianduja
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopData
+  id: gianduja
+  displayName: Gianduja
+  description: 
+  sprite: {fileID: 1585812535185176673, guid: 6e6dc2b6f43b401e80aeab26d05d8163, type: 3}
+  caseSprite: {fileID: 21300000, guid: adf4f0e322a7469aba16b702de790af6, type: 3}
+  color: {r: 0.54901963, g: 0.29411766, b: 0.22745098, a: 1}
+  cost: 4
+  family: 1
+  tier: 2
+  like: 7
+  cooldown: 2.8
+  onLickStatuses:
+  - status: 0
+    amount: 6
+  effects:
+  - trigger: 0
+    action: 2
+    target: 1
+    stat: 2
+    amount: 3

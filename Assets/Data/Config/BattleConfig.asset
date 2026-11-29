@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee65f49c0d3ae484186db30a3fe0dda9, type: 3}
+  m_Name: BattleConfig
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.BattleConfig
+  winsToWin: 10
+  startingLives: 3
+  plannedDays: 14
+  dayTargets: 64000000a4010000bc020000b00400006c070000280a0000ac0d0000cc10000088130000701700004c1d00002823000004290000e02e0000
+  simulationStep: 0.05
+  statusTickInterval: 1
+  safetyTimeLimit: 300
+  halfwayShiftFraction: 0.5
+  shiftCooldown: 3
+  statusesScaleWithLevel: 1
+  freezeScalesWithLevel: 0
+  voracityDecay: 1
+  tastinessGrowth: 1
+  freezeThreshold: 10
+  freezeDuration: 2
+  astringencyMultiplier: 0.5
+  astringencyDecay: 1
+  refreshedDuration: 4
+  refreshedMultiplier: 2.5
+  sourStatusMultiplier: 2
+  effectsScaleWithLevel: 1
+  maxLicksPerStep: 10
+  maxEffectDepth: 4

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3af4474c172a2cf4592df759845cbfd6, type: 3}
+  m_Name: ScoopTierCatalog
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopTierCatalog
+  entries:
+  - tier: 1
+    card: {fileID: 21300000, guid: b03b71149336e924f855092d050934a2, type: 3}
+    tray: {fileID: 21300000, guid: 1cae6e518b1d1824a89ed09c6b66e0cc, type: 3}
+    icon: {fileID: 21300000, guid: 2e8a716d01308f945b6cc94a7ed8265f, type: 3}
+    color: {r: 0.6039216, g: 0.8901961, b: 0.65882355, a: 1}
+    textColor: {r: 0.14901961, g: 0.41960785, b: 0.3372549, a: 1}
+  - tier: 2
+    card: {fileID: 21300000, guid: caa68ca5c18cdbc439964432ec7f2cea, type: 3}
+    tray: {fileID: 21300000, guid: 512c163b9fa010541a4e8ea0d9225c12, type: 3}
+    icon: {fileID: 21300000, guid: c6386067d27ae424ba8f7776d2d9a4a3, type: 3}
+    color: {r: 0.6392157, g: 0.6666667, b: 0.9411765, a: 1}
+    textColor: {r: 0.22745098, g: 0.20392157, b: 0.5294118, a: 1}
+  - tier: 3
+    card: {fileID: 21300000, guid: e729097cb3dbeb04f8dcd6379933ae90, type: 3}
+    tray: {fileID: 21300000, guid: fa6c125dced41d0438ea0c019a44aa10, type: 3}
+    icon: {fileID: 21300000, guid: 75e2609cce1bc2244980489a75d274dd, type: 3}
+    color: {r: 0.98039216, g: 0.84705883, b: 0.49019608, a: 1}
+    textColor: {r: 0.65882355, g: 0.3764706, b: 0.17254902, a: 1}

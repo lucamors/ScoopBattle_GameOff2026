@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322414a7efd1a114f9bf0b593f7b5f6e, type: 3}
+  m_Name: Scoop_Orange
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.ScoopData
+  id: orange
+  displayName: Orange
+  description: 
+  sprite: {fileID: 136958853174963006, guid: 8a8aeabb983c40ccb3d24f49ed33bba8, type: 3}
+  caseSprite: {fileID: 21300000, guid: a2804592dc3f46109c1f37ea785d0b84, type: 3}
+  color: {r: 0.96862745, g: 0.49803922, b: 0.12156863, a: 1}
+  cost: 3
+  family: 3
+  tier: 1
+  like: 1
+  cooldown: 2.5
+  onLickStatuses:
+  - status: 0
+    amount: 1
+  - status: 3
+    amount: 1
+  effects:
+  - trigger: 1
+    action: 2
+    target: 0
+    stat: 2
+    amount: 1

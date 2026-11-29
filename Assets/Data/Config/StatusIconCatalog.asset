@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 454f987b23599ab4e8b4d59e9eff7ab9, type: 3}
+  m_Name: StatusIconCatalog
+  m_EditorClassIdentifier: ScoopBattle.Core::ScoopBattle.Core.StatusIconCatalog
+  entries:
+  - status: 0
+    icon: {fileID: 21300000, guid: 1b8df135e186f1c43b4bc2e5ab7cb229, type: 3}
+    displayName: Voracity
+    color: {r: 0.9098039, g: 0.30588236, b: 0.40784314, a: 1}
+    curve: {fileID: 21300000, guid: dbb1514ecaa601d46ba9dbae0c121dab, type: 3}
+    rule: 'Scores points {every}: a lot at first, then {voracityDecay} less each
+      time.'
+  - status: 1
+    icon: {fileID: 21300000, guid: 13d383edc7deb4842bc87d8c1a863970, type: 3}
+    displayName: Tastiness
+    color: {r: 0.9490196, g: 0.59607846, b: 0.6509804, a: 1}
+    curve: {fileID: 21300000, guid: bfd65f30bbe58bb4d9be09455e16501b, type: 3}
+    rule: Scores points {every}, {tastinessGrowth} more each time. Slow start, big
+      finish.
+  - status: 2
+    icon: {fileID: 21300000, guid: 681ff32133144ed4784cb77453e0bf78, type: 3}
+    displayName: Freeze
+    color: {r: 0.54901963, g: 0.8156863, b: 0.9019608, a: 1}
+    curve: {fileID: 21300000, guid: 350b2282b1b41b343a034ca15c9c1116, type: 3}
+    rule: 'Builds up. At {freezeThreshold} the judge freezes: this cone stops for
+      {freezeDuration}s, then gets x{refreshedMultiplier} Like for {refreshedDuration}s.'
+  - status: 3
+    icon: {fileID: 21300000, guid: 14de813e34e5f0c4393634471724c026, type: 3}
+    displayName: Astringency
+    color: {r: 0.6039216, g: 0.8901961, b: 0.65882355, a: 1}
+    curve: {fileID: 21300000, guid: 82f7a85780e9fb74fa9acb5962fef541, type: 3}
+    rule: 'Sour judge: licks give x{astringencyMultiplier} Like, but Voracity and
+      Tastiness score x{sourStatusMultiplier}.'
+  - status: 4
+    icon: {fileID: 21300000, guid: 1cae5b24f5f4cbe409c0754a3d7add7e, type: 3}
+    displayName: Shift
+    color: {r: 0.9607843, g: 0.6627451, b: 0.44313726, a: 1}
+    curve: {fileID: 21300000, guid: fedc74dce8e8e384383f65da6ea46bda, type: 3}
+    rule: The two judges swap seats, taking their statuses with them.
