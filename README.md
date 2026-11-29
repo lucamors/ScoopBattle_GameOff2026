@@ -40,8 +40,8 @@ To play or test without the network, use local bots:
 
 Made in one month for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026).
 
-- [Name]: [role]
-- [Name]: [role]
+- [Matteo Cordioli](https://matteocordioli.itch.io/)
+- [Luca Morselli](https://lucamors.itch.io/)
 
 Third-party:
 
